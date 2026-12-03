@@ -501,6 +501,17 @@ test('Open Graph: every sitemap page has og:title, og:type, og:url and og:image'
   assertNoProblems('required Open Graph tags', problems);
 });
 
+test('Home button: every sitemap page except the home page opens <main> with a link back to /', () => {
+  const problems = [];
+  for (const page of sitemapPages()) {
+    if (page.path === '/') continue;
+    if (!/<main\b[^>]*>\s*<a class="kr-home-btn" href="\/">/.test(readText(page.file))) {
+      problems.push(`${page.path}: no home button at the top of <main>`);
+    }
+  }
+  assertNoProblems('home buttons', problems);
+});
+
 test('robots.txt declares the sitemap; llms.txt exists, is not empty, and every site URL in it resolves', () => {
   const problems = [];
   const sitemapUrl = `${SITE_ORIGIN}/sitemap.xml`;
