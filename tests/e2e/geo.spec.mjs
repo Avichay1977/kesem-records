@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 const enestAlbum = 'https://enest.bandcamp.com/album/my-silent-past';
 const selectedIndieExamples = [
-  ['maale-ashan', 'https://roeifreilich.bandcamp.com/album/--2', 'produced and mixed the single'],
+  ['maale-ashan', 'https://roeifreilich.bandcamp.com/album/--2', 'Produced and mixed the single'],
   ['nishmor-al-hahaverim', 'https://reinesgirls.bandcamp.com/album/-', 'mixed it with Eliyada Ramon'],
   ['harigush-shebanefila', 'https://roeifreilich.bandcamp.com/album/--3', 'contributed bass and backing vocals'],
 ];
@@ -100,7 +100,7 @@ for (const route of ['music-production', 'music-for-film-tv-advertising']) {
           .toHaveAttribute('href', /^https:\/\/wa\.me\//);
         const enest = page.locator('#selected-work article#my-silent-past');
         await expect(enest.getByRole('heading', { name: 'ENEST — My Silent Past' })).toBeVisible();
-        await expect(enest).toContainText('Avichai Tuchman co-produced the album with ENEST and mixed it.');
+        await expect(enest).toContainText('Co-produced the album with ENEST and mixed it.');
         await expect(enest.getByRole('link', { name: 'Listen and read the album credits on Bandcamp' }))
           .toHaveAttribute('href', enestAlbum);
         await expect(hebrew.getByRole('link', { name: 'My Silent Past' })).toHaveAttribute('href', '#my-silent-past');
