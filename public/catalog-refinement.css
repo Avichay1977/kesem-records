@@ -58,7 +58,6 @@ body:has(.kr-catalog) main{max-width:1240px;padding:40px 28px 72px}
 .kr-catalog .kc-alternates{padding:0 18px 12px;gap:12px}
 .kr-catalog .kc-alt,.kr-catalog .kc-retry{font:14px/1.5 Arial,sans-serif!important;min-height:44px}
 .kr-catalog .kc-archive-foot{font:14px/1.7 Arial,sans-serif}
-.preview-links{font-size:14px;gap:24px}
 .preview-caption,.preview-footer{font-size:13px}
 @media(max-width:1020px){.kr-catalog .kc-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
 @media(max-width:650px){body:has(.kr-catalog) main{padding:28px 18px 50px}.kr-catalog .kc-grid,.kr-catalog .kc-featured{grid-template-columns:minmax(0,1fr)}.kr-catalog .kc-featured .kc-card-copy{padding:22px}.kr-catalog .kc-featured h3{font-size:34px}.kr-catalog .kc-featured .kc-player-shell{max-height:350px;aspect-ratio:1}.kr-catalog .kc-card h3{font-size:25px}.kr-catalog .kc-filters button{font-size:14px;padding:10px 12px}.kr-catalog .kc-player-shell{max-height:380px}.kr-catalog .kc-player-shell:has(.kc-spotify-frame){max-height:none}.kr-catalog .kc-brand-links a{font-size:14px}}
